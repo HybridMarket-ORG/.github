@@ -7,6 +7,7 @@
 <div align="center">
 
 [![Website](https://img.shields.io/badge/Website-hybridmarket.org-2563EB?style=for-the-badge)](https://hybridmarket.org)
+[![Discord](https://img.shields.io/badge/Discord-Join_Community-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/8pAZxYH4M3)
 [![Brand Kit](https://img.shields.io/badge/Brand_Kit-hybrid--brand--kit-0A0B0E?style=for-the-badge)](https://github.com/HybridMarket-ORG/hybrid-brand-kit)
 [![HybridTools](https://img.shields.io/badge/Diagnostics-tools.hybridmarket.org-10B981?style=for-the-badge)](https://tools.hybridmarket.org)
 [![HybridDelivery](https://img.shields.io/badge/Signed_CDN-cdn.hybridmarket.org-0EA5E9?style=for-the-badge)](https://cdn.hybridmarket.org)
@@ -61,6 +62,7 @@ flowchart LR
 
 | Channel | Address |
 | :--- | :--- |
+| **Community & Support (Discord)** | [discord.gg/8pAZxYH4M3](https://discord.gg/8pAZxYH4M3) |
 | **Business & Engineering Inquiries** | [contact@hybridmarket.org](mailto:contact@hybridmarket.org) · [hybridmarket.org/hire](https://hybridmarket.org/hire) |
 | **Security & Vulnerability Disclosure** | [security@hybridmarket.org](mailto:security@hybridmarket.org) |
 | **Brand & Press Assets** | [hybridmarket.org/brand](https://hybridmarket.org/brand) · [`hybrid-brand-kit`](https://github.com/HybridMarket-ORG/hybrid-brand-kit) |
